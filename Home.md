@@ -11,6 +11,7 @@ Aplikacja mobilna FlatMates przeznaczona jest dla współlokatorów. Pomaga ona 
 * Tworzenie listy zadań
 * Wysyłanie powiadomień
 * Menu wyboru przejścia do konkretnych aktywności
+[kolejne pojawiać się będą wraz z następnymi iteracjami]
 
 ## Języki programowania i Frameworki:
 * Język: Java
