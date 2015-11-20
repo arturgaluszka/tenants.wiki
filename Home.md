@@ -23,3 +23,4 @@ Android Studio 1.5.0.4
 ---
 
 ## Wymagania niefunkcjonalne:
+* Urządzenie z Androidem w wersji minimum: 4.0.4
