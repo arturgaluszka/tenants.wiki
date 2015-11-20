@@ -20,7 +20,7 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Opis: Stworzenie liste zadań.
  * Czy zależy od innych tasków? Tak [Task 1]
  * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: 2 godziny
+ * Przewidywany czas wykonania: 4 godziny
  * Wykonanie Taska: [Do zrobienia]
  * Ocena planowanego czasu wykonania: [Do zrobienia]
 
@@ -28,7 +28,7 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Opis: Umożliwienie ustawienia notyfikacji na zadanie z listy do zrobienia
  * Czy zależy od innych tasków? Tak [Task 1, 2]
  * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: 3 godziny
+ * Przewidywany czas wykonania: 4 godziny
  * Wykonanie Taska: [Do zrobienia]
  * Ocena planowanego czasu wykonania: [Do zrobienia]
 
@@ -52,7 +52,7 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Opis: Dodanie priorytetów do zadań na liście
  * Czy zależy od innych tasków? Tak [Task 1, 2]
  * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: 2 godziny
+ * Przewidywany czas wykonania: 3 godziny
  * Wykonanie Taska: [Do zrobienia]
  * Ocena planowanego czasu wykonania: [Do zrobienia]
 
@@ -68,7 +68,7 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Opis: Tworzenie wspólnej listy wydatków
  * Czy zależy od innych tasków? Tak [Task 1]
  * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: 1 godzina
+ * Przewidywany czas wykonania: 4 godzina
  * Wykonanie Taska: [Do zrobienia]
  * Ocena planowanego czasu wykonania: [Do zrobienia]
 
@@ -76,7 +76,7 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Opis: Wirtualny portfel umożliwiający zarządzenie wspólnymi pieniędzmi 
  * Czy zależy od innych tasków? Tak [Task 7]
  * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: 3 godziny
+ * Przewidywany czas wykonania: 4 godziny
  * Wykonanie Taska: [Do zrobienia]
  * Ocena planowanego czasu wykonania: [Do zrobienia]
 
@@ -84,7 +84,7 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Opis: Testowanie Aplikacji
  * Czy zależy od innych tasków? Tak [Wszystkie poprzednie Taski]
  * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: 6 godzin
+ * Przewidywany czas wykonania: 2 godzin
  * Wykonanie Taska: [Do zrobienia]
  * Ocena planowanego czasu wykonania: [Do zrobienia]
 
