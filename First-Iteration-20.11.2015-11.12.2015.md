@@ -75,7 +75,7 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Ocena planowanego czasu wykonania: [Do zrobienia]
 
 * Task 9:
- * Opis: Testowanie Aplikacji
+ * Opis: Testowanie Aplikacji - Iteracja 1
  * Czy zależy od innych tasków? Tak [Wszystkie poprzednie Taski]
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: 2 godziny
@@ -83,7 +83,7 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Ocena planowanego czasu wykonania: [Do zrobienia]
 
 * Task 10:
- * Opis: Umieszczeniu najnowszej wersji aplikacji w zakładce "releases".
+ * Opis: Umieszczeniu najnowszej wersji aplikacji w zakładce "releases" - Iteracja 1
  * Czy zależy od innych tasków? Tak [Wszystkie poprzednie Taski]
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: < 1 godzina
