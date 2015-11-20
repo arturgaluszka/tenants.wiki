@@ -55,3 +55,11 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Przewidywany czas wykonania: 2 godziny
  * Wykonanie Taska: [Do zrobienia]
  * Ocena planowanego czasu wykonania: [Do zrobienia]
+
+* **Task 7:
+ * Opis: Testowanie Aplikacji
+ * Czy zależy od innych tasków? Tak [Wszystkie poprzednie Taski]
+ * Trudności w wykonaniu: brak
+ * Przewidywany czas wykonania: 6 godzin
+ * Wykonanie Taska: [Do zrobienia]
+ * Ocena planowanego czasu wykonania: [Do zrobienia]
