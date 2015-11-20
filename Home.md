@@ -17,7 +17,7 @@ Aplikacja mobilna Tenants przeznaczona jest dla współlokatorów. Pomaga ona zo
 Brak
 
 ## Środowisko:
-Android Studio
+Android Studio 1.5.0.4
 
 ## Diagramy UML:
 ---
