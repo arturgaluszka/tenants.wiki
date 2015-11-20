@@ -10,8 +10,8 @@ Aplikacja mobilna Tenants przeznaczona jest dla współlokatorów. Pomaga ona zo
 ## Wymagania Funkcjonalne:
 
 ## Języki programowania i Frameworki:
-Język: Java
-Framework: Android
+* Język: Java
+* Framework: Android
 
 ## Serwer:
 Brak
