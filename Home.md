@@ -1,5 +1,5 @@
 ## Nazwa Projektu:
-Flatmates
+FlatMates
 
 ## Wersja projektu:
 Obecnie w przygotowaniach
@@ -8,8 +8,8 @@ Obecnie w przygotowaniach
 Aplikacja mobilna Tenants przeznaczona jest dla współlokatorów. Pomaga ona zorganizować życie lokatorów na mieszkaniu.  Umożliwia ona poszczególnym użytkownikom tworzenie grup. W każdej grupie można ustalić obowiązki poszczególnych współlokatorów, listę zakupów, aplikacja również będzie udostępniała lokalizacje użytkowników należących do tej samej grupy.
 
 ## Wymagania Funkcjonalne:
-* Tworzenie listy zadań dla współlokatorów
-* Wysyłanie powiadomień
+* Tworzenie listy zadań
+* Ustawienia wysyłania powiadomień
 * Menu wyboru przejścia do konkretnych aktywności
 
 ## Języki programowania i Frameworki:
@@ -23,7 +23,7 @@ Brak
 Android Studio 1.5.0.4
 
 ## Diagramy UML:
----
+Brak
 
 ## Wymagania niefunkcjonalne:
 * Urządzenie z Androidem w wersji minimum: 4.0.4
