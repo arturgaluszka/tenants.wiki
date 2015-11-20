@@ -9,7 +9,7 @@ Aplikacja mobilna Tenants przeznaczona jest dla współlokatorów. Pomaga ona zo
 
 ## Wymagania Funkcjonalne:
 * Tworzenie listy zadań
-* Ustawienia wysyłania powiadomień
+* Wysyłanie powiadomień
 * Menu wyboru przejścia do konkretnych aktywności
 
 ## Języki programowania i Frameworki:
