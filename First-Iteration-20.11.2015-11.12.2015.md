@@ -52,14 +52,6 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Opis: Dodanie priorytetów do zadań na liście
  * Czy zależy od innych tasków? Tak [Task 1, 2]
  * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: 3 godziny
- * Wykonanie Taska: [Do zrobienia]
- * Ocena planowanego czasu wykonania: [Do zrobienia]
-
-* **Task 6:
- * Opis: Dodanie priorytetów do zadań na liście
- * Czy zależy od innych tasków? Tak [Task 1, 2]
- * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: 2 godziny
  * Wykonanie Taska: [Do zrobienia]
  * Ocena planowanego czasu wykonania: [Do zrobienia]
