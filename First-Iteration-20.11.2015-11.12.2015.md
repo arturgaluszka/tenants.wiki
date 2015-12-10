@@ -21,10 +21,10 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
 * Task 2:
  * Opis: Stworzenie liste zadań.
  * Czy zależy od innych tasków? Tak [Task 1]
- * Trudności w wykonaniu: brak
+ * Trudności w wykonaniu: zapisywanie listy do pliku wykorzystując istniejącą klase, brak wcześniejszych doświadczeń z IDE i Androidem
  * Przewidywany czas wykonania: 5 godzin
- * Wykonanie Taska: [Do zrobienia]
- * Ocena planowanego czasu wykonania: [Do zrobienia]
+ * Wykonanie Taska: [Wykonano]
+ * Ocena planowanego czasu wykonania: 8 godzin
 
 * Task 3:
  * Opis: Umożliwienie ustawienia notyfikacji na zadanie z listy do zrobienia
@@ -55,8 +55,8 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Czy zależy od innych tasków? Tak [Task 1, 2]
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: 3 godziny
- * Wykonanie Taska: [Do zrobienia]
- * Ocena planowanego czasu wykonania: [Do zrobienia]
+ * Wykonanie Taska: [Wykonano]
+ * Ocena planowanego czasu wykonania: 3 godziny
 
 * Task 7:
  * Opis: Tworzenie wspólnej listy wydatków
