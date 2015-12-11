@@ -2,7 +2,7 @@
 FlatMates
 
 ## Wersja projektu:
-Obecnie w przygotowaniach
+v0.1.0
 
 ## Opis Projektu:
 Aplikacja mobilna FlatMates przeznaczona jest dla współlokatorów. Pomaga ona zorganizować życie lokatorów w mieszkaniu.  Umożliwia ona poszczególnym użytkownikom tworzenie grup. W każdej grupie można ustalić obowiązki poszczególnych współlokatorów, listę zakupów, aplikacja również będzie udostępniała lokalizacje użytkowników należących do tej samej grupy.
