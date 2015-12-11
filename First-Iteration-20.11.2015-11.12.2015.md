@@ -61,18 +61,19 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
 * Task 7:
  * Opis: Tworzenie wspólnej listy wydatków
  * Czy zależy od innych tasków? Tak [Task 1]
- * Trudności w wykonaniu: brak
+ * Trudności w wykonaniu: problemy z dynamicznym dodawaniem pól, usunięciem domyślnego listenera na checkboxie
  * Przewidywany czas wykonania: 5 godziny
- * Wykonanie Taska: [Do zrobienia]
- * Ocena planowanego czasu wykonania: [Do zrobienia]
+ * Wykonanie Taska: [WYKONANE]
+ * Ocena planowanego czasu wykonania: zbyt krótki, początki projektu = dużo nieoczekiwanych problemów
+
 
 * Task 8:
  * Opis: Wirtualny portfel umożliwiający zarządzenie wspólnymi pieniędzmi 
  * Czy zależy od innych tasków? Tak [Task 1, 7]
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: 5 godziny
- * Wykonanie Taska: [Do zrobienia]
- * Ocena planowanego czasu wykonania: [Do zrobienia]
+ * Wykonanie Taska: [WYKONANE]
+ * Ocena planowanego czasu wykonania: adekwatny
 
 * Task 9:
  * Opis: Testowanie Aplikacji - Iteracja 1
