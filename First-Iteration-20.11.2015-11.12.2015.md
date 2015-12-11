@@ -15,15 +15,15 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Czy zależy od innych tasków? Nie
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: 4 godziny
- * Wykonanie Taska: [Do zrobienia]
- * Ocena planowanego czasu wykonania: [Do zrobienia]
+ * Wykonanie Taska: [WYKONANO]
+ * Ocena planowanego czasu wykonania: Za długi, wykonanie zajęło ok. 2 godzin
 
 * Task 2:
  * Opis: Stworzenie liste zadań.
  * Czy zależy od innych tasków? Tak [Task 1]
  * Trudności w wykonaniu: zapisywanie listy do pliku wykorzystując istniejącą klase, brak wcześniejszych doświadczeń z IDE i Androidem
  * Przewidywany czas wykonania: 5 godzin
- * Wykonanie Taska: [Wykonano]
+ * Wykonanie Taska: [WYKONANO]
  * Ocena planowanego czasu wykonania: 8 godzin
 
 * Task 3:
@@ -31,15 +31,15 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Czy zależy od innych tasków? Tak [Task 1, 2]
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: 5 godzin
- * Wykonanie Taska: [Do zrobienia]
- * Ocena planowanego czasu wykonania: [Do zrobienia]
+ * Wykonanie Taska: [WYKONANO]
+ * Ocena planowanego czasu wykonania: Optymalny czas na wykonanie tego zadania
 
 * Task 4:
  * Opis: Stworzenie responsywnego Layoutu
  * Czy zależy od innych tasków? Nie
  * Trudności w wykonaniu: Należy stestować na kilku urządzeniach w celu dokładnego sprawdzenia responsywności
  * Przewidywany czas wykonania: 5 godzin
- * Wykonanie Taska: [Do zrobienia]
+ * Wykonanie Taska: [WYKONANO]
  * Ocena planowanego czasu wykonania: [Do zrobienia]
 
 * Task 5:
@@ -47,8 +47,8 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Czy zależy od innych tasków? Tak [Task 1, 2]
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: 2 godziny
- * Wykonanie Taska: [Do zrobienia]
- * Ocena planowanego czasu wykonania: [Do zrobienia]
+ * Wykonanie Taska: [WYKONANO]
+ * Ocena planowanego czasu wykonania: Optymalny czas na wykonanie tego zadania
 
 * Task 6:
  * Opis: Dodanie priorytetów do zadań na liście
@@ -80,8 +80,8 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Czy zależy od innych tasków? Tak [Wszystkie poprzednie Taski]
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: 2 godziny
- * Wykonanie Taska: [Do zrobienia]
- * Ocena planowanego czasu wykonania: [Do zrobienia]
+ * Wykonanie Taska: [WYKONANO]
+ * Ocena planowanego czasu wykonania: Optymalny czas na wykonanie tego zadania
 
 * Task 10:
  * Opis: Umieszczeniu najnowszej wersji aplikacji w zakładce "releases" - Iteracja 1
