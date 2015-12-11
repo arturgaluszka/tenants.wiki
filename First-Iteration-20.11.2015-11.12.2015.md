@@ -40,7 +40,7 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Trudności w wykonaniu: Należy stestować na kilku urządzeniach w celu dokładnego sprawdzenia responsywności
  * Przewidywany czas wykonania: 5 godzin
  * Wykonanie Taska: [WYKONANE]
- * Ocena planowanego czasu wykonania: [Do zrobienia]
+ * Ocena planowanego czasu wykonania: Przewidywany czas wykonania okazał się zbyt długi
 
 * Task 5:
  * Opis: Stworzenie podstawowych diagramów UML
