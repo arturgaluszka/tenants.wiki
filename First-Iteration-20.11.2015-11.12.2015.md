@@ -32,7 +32,7 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: 5 godzin
  * Wykonanie Taska: [WYKONANE]
- * Ocena planowanego czasu wykonania: Optymalny czas na wykonanie tego zadania
+ * Ocena planowanego czasu wykonania: Optymalny czas na wykonanie tego zadania, pomimo problemów z API
 
 * Task 4:
  * Opis: Stworzenie responsywnego Layoutu
@@ -88,5 +88,5 @@ zintegrowanie zespołu oraz zaznajomienie z obsługą githuba.
  * Czy zależy od innych tasków? Tak [Wszystkie poprzednie Taski]
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: < 1 godzina
- * Wykonanie Taska: [Do zrobienia]
- * Ocena planowanego czasu wykonania: [Do zrobienia]
+ * Wykonanie Taska: [WYKONANE]
+ * Ocena planowanego czasu wykonania: adekwatna
