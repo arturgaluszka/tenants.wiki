@@ -8,35 +8,9 @@ Dodanie nowych funkcjonalności z uwzględnieniem rozszerzenia uprzednio dodanyc
 * Baza danych
 
 ### Do zrobienia:
-## Jakub Najgebauer
-* Task 1:
- * Opis: Rozszerzenie działania funkcjonalności powiadomień
- * Czy zależy od innych tasków? Nie
- * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: ? godziny
- * Wykonanie Taska: [DO ZROBIENIA]
- * Ocena planowanego czasu wykonania:
 
-## Artur Gałuszka
-* Task 2:
- * Opis: Archwizacja danych
- * Czy zależy od innych tasków? Nie
- * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: ? godziny
- * Wykonanie Taska: [DO ZROBIENIA]
- * Ocena planowanego czasu wykonania:
-
-## NN
-* Task 3:
- * Opis: Synchronizacja danych
- * Czy zależy od innych tasków? Nie
- * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: ? godziny
- * Wykonanie Taska: [DO ZROBIENIA]
- * Ocena planowanego czasu wykonania:
-
-## NN
-* Task 4:
+## Karol Bilicki
+* Task 11:
  * Opis: Serwer i jego konfiguracja
  * Czy zależy od innych tasków? Nie
  * Trudności w wykonaniu: brak
@@ -44,8 +18,7 @@ Dodanie nowych funkcjonalności z uwzględnieniem rozszerzenia uprzednio dodanyc
  * Wykonanie Taska: [DO ZROBIENIA]
  * Ocena planowanego czasu wykonania:
 
-## NN
-* Task 5:
+* Task 12:
  * Opis: Podłączenie bazy danych
  * Czy zależy od innych tasków? Nie
  * Trudności w wykonaniu: brak
@@ -53,17 +26,33 @@ Dodanie nowych funkcjonalności z uwzględnieniem rozszerzenia uprzednio dodanyc
  * Wykonanie Taska: [DO ZROBIENIA]
  * Ocena planowanego czasu wykonania:
 
-## NN
-* Task 6:
- * Opis: Wydzielenie odpowiednich opcji dla konkretnego mieszkania
+## Jakub Najgebauer
+* Task 13:
+ * Opis: Rozszerzenie działania funkcjonalności powiadomień
+ * Czy zależy od innych tasków? Nie
+ * Trudności w wykonaniu: brak
+ * Przewidywany czas wykonania: ? godziny
+ * Wykonanie Taska: [DO ZROBIENIA]
+ * Ocena planowanego czasu wykonania: brak
+
+* Task 14:
+ * Opis: Testowanie Aplikacji - Iteracja 2
+ * Czy zależy od innych tasków? Tak [Wszystkie Taski muszą zostac wykonane]
+ * Trudności w wykonaniu: brak
+ * Przewidywany czas wykonania: 2 godziny
+ * Wykonanie Taska: [DO ZROBIENIA]
+ * Ocena planowanego czasu wykonania: brak
+
+## Paweł Kaleciński
+* Task 15:
+ * Opis: Archwizacja danych
  * Czy zależy od innych tasków? Nie
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: ? godziny
  * Wykonanie Taska: [DO ZROBIENIA]
  * Ocena planowanego czasu wykonania:
 
-## NN
-* Task 7:
+* Task 16:
  * Opis: Stworzenie diagramów UML
  * Czy zależy od innych tasków? Nie
  * Trudności w wykonaniu: brak
@@ -71,11 +60,28 @@ Dodanie nowych funkcjonalności z uwzględnieniem rozszerzenia uprzednio dodanyc
  * Wykonanie Taska: [DO ZROBIENIA]
  * Ocena planowanego czasu wykonania:
 
-## NN
-* Task 8:
+## Artur Gałuszka
+* Task 17:
+ * Opis: Synchronizacja danych
+ * Czy zależy od innych tasków? Nie
+ * Trudności w wykonaniu: brak
+ * Przewidywany czas wykonania: ? godziny
+ * Wykonanie Taska: [DO ZROBIENIA]
+ * Ocena planowanego czasu wykonania:
+
+* Task 18:
+ * Opis: Wydzielenie odpowiednich opcji dla konkretnego mieszkania
+ * Czy zależy od innych tasków? Nie
+ * Trudności w wykonaniu: brak
+ * Przewidywany czas wykonania: ? godziny
+ * Wykonanie Taska: [DO ZROBIENIA]
+ * Ocena planowanego czasu wykonania:
+
+* Task 19:
  * Opis: Umieszczeniu najnowszej wersji aplikacji w zakładce "releases" - Iteracja 1
  * Czy zależy od innych tasków? Tak [Wszystkie poprzednie Taski]
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: < 1 godzina
  * Wykonanie Taska: [DO ZROBIENIA]
  * Ocena planowanego czasu wykonania: 
+
