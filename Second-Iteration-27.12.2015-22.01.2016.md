@@ -14,17 +14,17 @@ Dodanie nowych funkcjonalności z uwzględnieniem rozszerzenia uprzednio dodanyc
  * Opis: Serwer i jego konfiguracja
  * Czy zależy od innych tasków? Nie
  * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: ? godziny
- * Wykonanie Taska: [DO ZROBIENIA]
- * Ocena planowanego czasu wykonania:
+ * Przewidywany czas wykonania: 2 godziny
+ * Wykonanie Taska: [WYKONANE]
+ * Ocena planowanego czasu wykonania:ok
 
 * Task 12:
  * Opis: Podłączenie bazy danych
  * Czy zależy od innych tasków? Nie
  * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: ? godziny
- * Wykonanie Taska: [DO ZROBIENIA]
- * Ocena planowanego czasu wykonania:
+ * Przewidywany czas wykonania: 2 godziny
+ * Wykonanie Taska: [WYKONANE]
+ * Ocena planowanego czasu wykonania:ok
 
 ## Jakub Najgebauer
 * Task 13:
@@ -64,17 +64,17 @@ Dodanie nowych funkcjonalności z uwzględnieniem rozszerzenia uprzednio dodanyc
 * Task 17:
  * Opis: Synchronizacja danych
  * Czy zależy od innych tasków? Nie
- * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: ? godziny
- * Wykonanie Taska: [DO ZROBIENIA]
- * Ocena planowanego czasu wykonania:
+ * Trudności w wykonaniu: obsługa internetu w androdzie, REST, obsługa sytuacji wyjątkowych
+ * Przewidywany czas wykonania: 5 godziny
+ * Wykonanie Taska: [WYKONANE]
+ * Ocena planowanego czasu wykonania: Zbyt krótki, pojawiły się duże problemy w komunikacji za pomocą RESTA 
 
 * Task 18:
  * Opis: Wydzielenie odpowiednich opcji dla konkretnego mieszkania
  * Czy zależy od innych tasków? Nie
  * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: ? godziny
- * Wykonanie Taska: [DO ZROBIENIA]
+ * Przewidywany czas wykonania: 2 godziny
+ * Wykonanie Taska: [WYKONANE]
  * Ocena planowanego czasu wykonania:
 
 * Task 19:
