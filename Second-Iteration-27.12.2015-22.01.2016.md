@@ -31,7 +31,7 @@ Dodanie nowych funkcjonalności z uwzględnieniem rozszerzenia uprzednio dodanyc
  * Opis: Rozszerzenie działania funkcjonalności powiadomień
  * Czy zależy od innych tasków? Nie
  * Trudności w wykonaniu: Obsługa powiadomień , gdy któryś z użytkowników usunie zadanie
- * Przewidywany czas wykonania: 8 godzin
+ * Przewidywany czas wykonania: 4 godzin
  * Wykonanie Taska: [WYKONANE]
  * Ocena planowanego czasu wykonania: Dłuższa od planowanego z powodu obsługi wyjątkowych sytuacji
 
