@@ -30,18 +30,18 @@ Dodanie nowych funkcjonalności z uwzględnieniem rozszerzenia uprzednio dodanyc
 * Task 13:
  * Opis: Rozszerzenie działania funkcjonalności powiadomień
  * Czy zależy od innych tasków? Nie
- * Trudności w wykonaniu: brak
- * Przewidywany czas wykonania: ? godziny
- * Wykonanie Taska: [DO ZROBIENIA]
- * Ocena planowanego czasu wykonania: brak
+ * Trudności w wykonaniu: Obsługa powiadomień , gdy któryś z użytkowników usunie zadanie
+ * Przewidywany czas wykonania: 8 H
+ * Wykonanie Taska: [WYKONANE]
+ * Ocena planowanego czasu wykonania: Dłuższa od planowanego z powodu obsługi wyjątkowych sytuacji
 
 * Task 14:
  * Opis: Testowanie Aplikacji - Iteracja 2
  * Czy zależy od innych tasków? Tak [Wszystkie Taski muszą zostac wykonane]
- * Trudności w wykonaniu: brak
+ * Trudności w wykonaniu: Brak możliwości testowania na różnych urządzeniach, opieranie się na maszynach członków zespołu
  * Przewidywany czas wykonania: 2 godziny
- * Wykonanie Taska: [DO ZROBIENIA]
- * Ocena planowanego czasu wykonania: brak
+ * Wykonanie Taska: [WYKONANE]
+ * Ocena planowanego czasu wykonania: Prawidłowa
 
 ## Paweł Kaleciński
 * Task 15:
