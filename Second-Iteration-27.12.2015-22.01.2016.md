@@ -46,8 +46,8 @@ Dodanie nowych funkcjonalności z uwzględnieniem rozszerzenia uprzednio dodanyc
 ## Paweł Kaleciński
 * Task 15:
  * Opis: Archwizacja danych
- * Czy zależy od innych tasków? Nie
- * Trudności w wykonaniu: brak
+ * Czy zależy od innych tasków? Tak
+ * Trudności w wykonaniu: Prawidłowa obsługa web service
  * Przewidywany czas wykonania: ? godziny
  * Wykonanie Taska: [DO ZROBIENIA]
  * Ocena planowanego czasu wykonania:
@@ -57,8 +57,8 @@ Dodanie nowych funkcjonalności z uwzględnieniem rozszerzenia uprzednio dodanyc
  * Czy zależy od innych tasków? Nie
  * Trudności w wykonaniu: brak
  * Przewidywany czas wykonania: 2 godziny
- * Wykonanie Taska: [DO ZROBIENIA]
- * Ocena planowanego czasu wykonania:
+ * Wykonanie Taska: [WYKONANE]
+ * Ocena planowanego czasu wykonania: Adekwatny
 
 ## Artur Gałuszka
 * Task 17:
