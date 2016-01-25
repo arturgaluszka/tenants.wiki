@@ -78,9 +78,9 @@ Dodanie nowych funkcjonalności z uwzględnieniem rozszerzenia uprzednio dodanyc
  * Ocena planowanego czasu wykonania:
 
 * Task 19:
- * Opis: Umieszczeniu najnowszej wersji aplikacji w zakładce "releases" - Iteracja 1
+ * Opis: Umieszczeniu najnowszej wersji aplikacji w zakładce "releases" - Iteracja 2
  * Czy zależy od innych tasków? Tak [Wszystkie poprzednie Taski]
- * Trudności w wykonaniu: brak
+ * Trudności w wykonaniu: Repozytorium wymaga sprzątania, a kod refactoringu
  * Przewidywany czas wykonania: < 1 godzina
  * Wykonanie Taska: [DO ZROBIENIA]
  * Ocena planowanego czasu wykonania: 
