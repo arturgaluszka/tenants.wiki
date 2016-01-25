@@ -13,20 +13,23 @@ Aplikacja mobilna FlatMates przeznaczona jest dla współlokatorów. Pomaga ona 
 * Menu wyboru przejścia do konkretnych aktywności
 * Wirtualny Portfel i zarządzanie wydatkami
 * Responsywny Layout
+* Zsynchronizowane dane
 * [kolejne pojawiać się będą wraz z następnymi iteracjami]
 
 ## Języki programowania i Frameworki:
-* Język: Java
-* Framework: Android
+* Języki: Java, JavaScript
+* Framework: Android, NodeJS
 
 ## Serwer:
 Brak
 
 ## Środowisko:
 Android Studio 1.5.0.4
+WebStorm 10.0.4
+MySQL Workbench 6.3
 
 ## Diagramy UML:
-Brak
+W folderze documentation
 
 ## Wymagania niefunkcjonalne:
 * Urządzenie z Androidem w wersji minimum: 4.0.4
