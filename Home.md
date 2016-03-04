@@ -18,7 +18,7 @@ Aplikacja mobilna FlatMates przeznaczona jest dla współlokatorów. Pomaga ona 
 
 ## Języki programowania i Frameworki:
 * Języki: Java, JavaScript
-* Framework: Android, NodeJS
+* Framework: Android, NodeJS,ReactJS
 
 ## Serwer:
 Brak
