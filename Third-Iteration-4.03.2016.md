@@ -12,3 +12,12 @@ Ustalenie API serwera.
  * Przewidywany czas wykonania: 10 godzin
  * Wykonanie Taska: [WYKONANE]
  * Ocena planowanego czasu wykonania: Zbyt krótki, pojawiły się duże problemy związane z logowaniem użytkownika
+
+## Karol Bilicki
+* Task 21:
+ * Opis: Stworzenie widoków dla strony internetowej 
+ * Czy zależy od innych tasków? Nie
+ * Trudności w wykonaniu: Brak większego obeznania z CSS
+ * Przewidywany czas wykonania:  15h
+ * Wykonanie Taska: [WYKONANE]
+ * Ocena planowanego czasu wykonania: Za krótki (duże problemy z CSS), brak ogólnej koncepcji.
