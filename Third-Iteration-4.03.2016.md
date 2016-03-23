@@ -21,3 +21,11 @@ Ustalenie API serwera.
  * Przewidywany czas wykonania:  15h
  * Wykonanie Taska: [WYKONANE]
  * Ocena planowanego czasu wykonania: Za krótki (duże problemy z CSS), brak ogólnej koncepcji.
+
+* Task 22:
+ * Opis: Poprawa istniejących widokow
+ * Czy zależy od innych tasków? Nie
+ * Trudności w wykonaniu: Brak
+ * Przewidywany czas wykonania:  4h
+ * Wykonanie Taska: [WYKONANE]
+ * Ocena planowanego czasu wykonania: Wystarcząjący
