@@ -5,5 +5,5 @@
  - spacja w nazwie użytkownika bądź mieszkania powoduję wyłączenie się serwera NodeJS
  - nie można cofnąć z powrotem rezerwacji produktu
  - link "Next" występuje mimo to, że nie ma następnej strony
-
+ - brak komunikatów o pomyślnym zakończeniu edycji konta i mieszkania
 
