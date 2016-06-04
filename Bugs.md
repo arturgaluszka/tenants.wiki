@@ -7,3 +7,6 @@
 2. Aplikacja mobilna
  - problem z dodawaniem produktów podczas zmiany mieszkania gdy użytkownik zalogowany na inne mieszkanie.
 
+3. Serwer
+ - mało bezpieczny, nie hashowany token, z nieskończoną ważnością
+ - brak odrzuciania duplikatów w nazwach mieszkań
